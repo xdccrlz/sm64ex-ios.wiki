@@ -16,15 +16,15 @@ ioslib/
 
 ├── include/
      
-│   ├── SDL2/
+│    ├── SDL2/
       
-│      └── <All of SDL2's include files>
+│       └── <All of SDL2's include files>
 
 └── lib/
     
-    ├── libSDL2.a
+     ├── libSDL2.a
     
-    └── libSDL2main.a
+     └── libSDL2main.a
 
 
 
