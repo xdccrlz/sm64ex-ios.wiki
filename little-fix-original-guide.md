@@ -13,17 +13,17 @@ Navigate back to your SDL2-2.x.x folder you extracted earlier and copy the inclu
 Your folder structure should look like this:
 
 ioslib/
-|
+
 ├── include/
-|   |  
+     
 │   ├── SDL2/
-|      |
+      
 │      └── <All of SDL2's include files>
-|
+
 └── lib/
-    |
+    
     ├── libSDL2.a
-    |
+    
     └── libSDL2main.a
 
 
