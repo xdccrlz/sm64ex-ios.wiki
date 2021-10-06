@@ -11,7 +11,7 @@ Inside that directory, create a folder called **ioslib**. Inside **ioslib**, cre
 Paste libSDL2.a and libSDL2main.a into lib
 Navigate back to your SDL2-2.x.x folder you extracted earlier and copy the include folder and paste it inside **ioslib**/include. Rename it to SDL2.
 Your folder structure should look like this:
-**ioslib**/
+ioslib/
 ├── include/
 │   ├── SDL2/
 │      └── <All of SDL2's include files>
